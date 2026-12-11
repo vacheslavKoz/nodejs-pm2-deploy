@@ -1,3 +1,6 @@
-# Деплой приложения на сервер с использованием pm2
+# Mesto: деплой на сервер
 
-Стартеркит проекта по автоматизации деплоя фронтенда и бэкенда при помощи pm2 (pm2 deploy)
+IP адрес 81.26.185.213
+Frontend https://vacheslav-mesto.nomorepartiessite.ru
+Backend https://vacheslav-mesto-api.nomorepartiessite.ru
+
